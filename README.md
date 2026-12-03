@@ -17,6 +17,7 @@ In order to get the highest inference speed and maximum data privacy with no dep
 ## Setup & Installation
 
 ### Requirements
+* **OS:** macOS (Apple Silicon M1/M2/M3/M4 recommended for Metal GPU acceleration; *Linux/Windows users may need to adjust Docker host networking and CUDA settings*)
 * [Ollama](https://ollama.com/) (macOS desktop application)
 * [Docker Desktop](https://www.docker.com/)
 
