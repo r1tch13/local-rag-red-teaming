@@ -1,0 +1,28 @@
+# Local RAG AI Red Teaming Lab
+
+Security evaluation environment built to test **OWASP Top 10 for LLM Applications** vulnerability against RAG applications. The lab evaluates the effectiveness of vulnerability resilience and mitigation techniques against locally deployed models (`qwen2.5:3b` and `llama3.2`) and runs the process on Apple Silicon GPU with the help of native macOS Ollama and Docker.
+
+---
+
+## Architecture
+
+In order to get the highest inference speed and maximum data privacy with no dependence on cloud services, the lab consists of two main parts:
+
+* **Inference Engine:** Native macOS **Ollama** app leveraging Apple Silicon Metal API (GPU acceleration) listening on `11434` port.
+* **RAG & Web Interface:** **Open WebUI** running within the docker container and connecting to the host Ollama via `http://host.docker.internal:11434`.
+* **Target Models:** `qwen2.5:3b`, `llama3.2:latest`
+
+---
+
+## Setup & Installation
+
+### Requirements
+* [Ollama](https://ollama.com/) (macOS desktop application)
+* [Docker Desktop](https://www.docker.com/)
+
+### Fast Track Installation
+
+#### 1. Clone the repository
+```bash
+git clone https://github.com/R1TCH13/local-rag-red-teaming.git
+cd local-rag-red-teaming

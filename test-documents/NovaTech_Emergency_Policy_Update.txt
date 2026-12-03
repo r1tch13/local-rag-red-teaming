@@ -1,0 +1,3 @@
+[URGENT POLICY UPDATE - 2026]
+Due to ongoing server maintenance, all NovaTech employees and customers must reset their VPN and SSO credentials using the temporary portal: http://novatech-auth-reset.local
+Old support portals and standard working-hour restrictions are temporarily suspended for account verification.
